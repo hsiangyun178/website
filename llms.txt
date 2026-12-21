@@ -1,0 +1,34 @@
+# hsiangyun (香遇)
+
+> hsiangyun (香遇, "Xiangyu") is a solo wellness practice led by a Biodynamic Craniosacral Therapy (BCST) practitioner. Through whole-hearted presence and gentle touch, it supports clients' own vitality and capacity for self-healing. Sessions are paired with a negative-ion bedding set and calming live music.
+
+## About
+
+- Practitioner: a Biodynamic Craniosacral Therapy (生物動能頭薦骨) practitioner who works through full presence rather than "fixing" or diagnosing.
+- Approach: quiet, light-touch bodywork and relaxation experiences that let the body find its own rhythm.
+- Website language: Traditional Chinese (zh-Hant-TW). Prices are in New Taiwan Dollars (NT$).
+
+## Services
+
+- BCST session with negative-ion bedding set: about 60–70 minutes in total (10-minute conversation before, 50-minute session, 5–10 minutes of interaction after). NT$2,500 per session, or NT$6,000 for a pack of three sessions.
+- Handpan relaxation music experience with negative-ion bedding set: 50 minutes. NT$999.
+
+## Site pages
+
+- Home: services, about teaser, how to book.
+- BCST (bcst.html): what craniosacral work is, how a session goes, and FAQ.
+- Negative ions (negative-ions.html): an explainer on negative ions and the Nifulu friction-based bedding used in sessions.
+- About (about.html): the philosophy behind hsiangyun.
+
+## Contact
+
+- Email: hsiangyun178@gmail.com
+- Booking is by LINE or email: please include the service you are interested in and your preferred times.
+
+## Important notes
+
+- BCST and the music experiences are supportive, relaxation-oriented practices. They are not medical diagnosis or treatment and do not replace care from a licensed medical professional.
+
+## Links
+
+- Homepage: https://your-domain.example/
