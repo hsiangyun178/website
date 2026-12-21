@@ -71,5 +71,4 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-# 上線後請取消註解並改成你的網址
-# Sitemap: https://your-domain.example/sitemap.xml
+# Sitemap: website-wheat-psi-36.vercel.app
